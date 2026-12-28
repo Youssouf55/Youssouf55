@@ -37,11 +37,11 @@
 <details>
 <summary><b>Chargé de mission Pricing</b>, GEODIS, sept. 2026 - aujourd'hui</summary>
 
-Équipe Pricing de la DCMC (Direction commerciale, marketing et communication), au siège de GEODIS Distribution & Express. Rôle transverse en appui aux directions régionales.
+Équipe Pricing, rattachée au Marketing de la DCMC (Direction commerciale, marketing et communication), au siège de GEODIS Distribution & Express. Rôle transverse en appui aux directions régionales.
 
 - Politique tarifaire et rentabilité : diagnostic du positionnement prix et des pratiques de remise, analyse de la marge, puis propositions d'évolution étayées par les données.
 - Pilotage de la performance pricing : construction des KPI et des reportings mensuels de rendement tarifaire par option, par région et par segment de clientèle, et suivi des frais complémentaires.
-- Analyse de données clients et marché : segmentation, dynamique du portefeuille et secteurs à potentiel, pour orienter les priorités commerciales.
+- Marketing et marché : segmentation des clients, études par secteur d'activité, comparaison avec le marché et ciblage des secteurs à potentiel, pour orienter les priorités commerciales.
 - Études de rentabilité, modélisation et aide à la décision pour la direction : réalisation des prix, prévision des volumes, moteurs du chiffre d'affaires et de la marge.
 - Maîtrise avancée des outils d'analyse : SQL, Python, Power BI (modèles de données, DAX), Power Query, automatisation VBA et Excel avancé, avec contrôle et fiabilisation des chiffres publiés.
 
@@ -57,6 +57,7 @@ U Logistique (Coopérative U), réseau de 109 magasins. Environnement à tempér
 - Projets d'optimisation fondés sur les données, dont une étude sur les retours à vide des camions : taux ramené à 21 %.
 - Déploiement d'outils numériques et formation des équipes à leur usage.
 - Tableaux de bord de performance (taux de service de 98 %) et automatisation du reporting : Excel, VBA, Power Query, Power BI.
+- Gestion des litiges : recherche des responsabilités, réunion des preuves, règlement négocié, contrôle des kilomètres facturés.
 
 </details>
 
@@ -65,21 +66,32 @@ U Logistique (Coopérative U), réseau de 109 magasins. Environnement à tempér
 
 Activité menée en parallèle de mes études, auprès d'ETI.
 
-Je cadrais les besoins avec les dirigeants, puis je construisais le modèle de données et les livrables : tableaux de bord Power BI, bases de données, CRM, automatisations VBA, no-code et IA générative. Je gérais aussi la relation commerciale, les devis et la facturation, et je coordonnais des développeurs à distance.
+- Cadrage des besoins avec les dirigeants.
+- Construction du modèle de données et des livrables : tableaux de bord Power BI, bases de données, CRM, automatisations VBA, no-code et IA générative.
+- Relation commerciale, devis et facturation.
+- Coordination de développeurs à distance.
 
 </details>
 
 <details>
 <summary><b>Achats et suivi de projet</b>, Alternative Group Investment, juin 2024 - août 2024</summary>
 
-Programme de forages soutenu par l'UNICEF. Sélection et évaluation des fournisseurs, des sous-traitants et des transporteurs, puis passation des commandes. Suivi de l'exécution avec chacun d'eux.
+Programme de forages soutenu par l'UNICEF.
+
+- Sélection et évaluation des fournisseurs, des sous-traitants et des transporteurs.
+- Passation des commandes.
+- Suivi de l'exécution avec chacun d'eux.
 
 </details>
 
 <details>
 <summary><b>Coordination de projets</b>, Mosaic International, juin 2023 - août 2023</summary>
 
-Prestataire sur des projets dans l'énergie, les télécoms et l'humanitaire. Suivi des coûts, des délais et des volumes sur des projets pétroliers, avec un reporting régulier.
+Prestataire sur des projets dans l'énergie, les télécoms et l'humanitaire.
+
+- Suivi du déploiement de sites télécoms (génie civil, pylônes) : recueil des besoins et points d'avancement.
+- Suivi des coûts, des délais et des volumes sur des projets pétroliers, avec un reporting régulier.
+- Coordination de la distribution de carburant et de marchandises pour des opérateurs télécoms et des organisations internationales (UNICEF, PAM, OMS, MSF).
 
 </details>
 
@@ -87,7 +99,11 @@ Prestataire sur des projets dans l'énergie, les télécoms et l'humanitaire. Su
 
 **Mise en place d'un système de suivi de la performance**, MOSAIC BLEU, oct. 2023 - déc. 2023
 
-Conception et déploiement d'un outil de pilotage pour une entreprise du secteur de l'énergie : analyse des besoins, paramétrage et formation des utilisateurs. Modélisation des processus et définition des indicateurs adaptés à son activité.
+Conception et déploiement d'un outil de pilotage pour une entreprise du secteur de l'énergie :
+
+- Analyse des besoins.
+- Paramétrage et formation des utilisateurs.
+- Modélisation des processus et définition des indicateurs adaptés à son activité.
 
 ## Formation
 
@@ -97,6 +113,38 @@ Conception et déploiement d'un outil de pilotage pour une entreprise du secteur
   <img src="formation.svg" width="100%" alt="Master TLTE, Sorbonne Université, sept. 2026 - aujourd'hui. Supply chain connectée, Université de Caen Normandie, sept. 2023 - juin 2026. Classe préparatoire aux grandes écoles, voie économique et commerciale, Lycée Jean-Baptiste Corot, sept. 2021 - juin 2023.">
 </picture>
 </p>
+
+<details>
+<summary><b>Master TLTE</b>, Sorbonne Université, sept. 2026 - aujourd'hui</summary>
+
+Commerce et transport internationaux, droit, finance, énergie. En anglais, en alternance.
+
+- Commerce international : incoterms, politiques et accords commerciaux, douanes, cadre juridique.
+- Transport : maritime, aérien, ferroviaire, routier, intermodal, conteneurisation, affrètement maritime.
+- Droit et conformité : droit du transport, droit maritime, réglementation européenne, compliance, gestion des risques.
+- Finance : finance d'entreprise, gestion budgétaire, indicateurs de performance, économie des transports, évaluation de projets (VAN, TRI).
+- Supply chain : approvisionnements, prévision de la demande, S&OP, conception de réseaux, optimisation, lean, green supply chain.
+- Énergie : enjeux énergétiques, transition bas carbone, géopolitique, résilience.
+- Outils : R, Python, SQL, Power BI, QGIS, Excel, systèmes d'information.
+- Savoir-faire : analyser un réseau, comparer des solutions (coût, délai, risque, carbone), présenter une décision en anglais.
+
+</details>
+
+<details>
+<summary><b>Supply chain connectée</b>, Université de Caen Normandie, sept. 2023 - juin 2026</summary>
+
+Achats, contrats, finance et supply chain, appliqués au transport.
+
+- Achats et négociation : analyse du besoin, cahier des charges, appels d'offres, sélection des fournisseurs, négociation commerciale, marketing.
+- Contrats : droit commercial, droit des transports, contrats de prestations logistiques, sous-traitance, litiges.
+- International : commerce, incoterms, douane, assurances, gestion des risques, stratégie logistique.
+- Finance : comptabilité générale, coûts complets, coûts de transport, gestion financière, contrôle de gestion, gestion budgétaire.
+- Données : SQL, bases de données, Power BI, tableaux de bord, statistiques, prévision, recherche opérationnelle, optimisation.
+- Supply chain : S&OP, approvisionnements, modélisation des processus, lean et six sigma, ERP.
+- Transport : maritime, aérien, ferroviaire, fluvial, routier.
+- Projet : management de projet, méthodes agiles, management d'équipe, conduite du changement.
+
+</details>
 
 ## Licences et certifications
 
