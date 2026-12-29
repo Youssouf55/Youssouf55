@@ -117,15 +117,16 @@ Conception et déploiement d'un outil de pilotage pour une entreprise du secteur
 <details>
 <summary><b>Master TLTE</b>, Sorbonne Université, sept. 2026 - aujourd'hui</summary>
 
-Commerce et transport internationaux, droit, finance, énergie. En anglais, en alternance.
+Commerce et transport internationaux, géopolitique, droit, finance, énergie. En anglais, en alternance.
 
 - Commerce international : incoterms, politiques et accords commerciaux, douanes, cadre juridique.
 - Transport : maritime, aérien, ferroviaire, routier, intermodal, conteneurisation, affrètement maritime.
-- Droit et conformité : droit du transport, droit maritime, réglementation européenne, compliance, gestion des risques.
+- Géopolitique et gestion des risques : détroits, corridors, itinéraires de remplacement, résilience.
+- Droit et conformité : droit du transport, droit maritime, réglementation européenne, compliance.
 - Finance : finance d'entreprise, gestion budgétaire, indicateurs de performance, économie des transports, évaluation de projets (VAN, TRI).
-- Supply chain : approvisionnements, prévision de la demande, S&OP, conception de réseaux, optimisation, lean, green supply chain.
-- Énergie : enjeux énergétiques, transition bas carbone, géopolitique, résilience.
-- Outils : R, Python, SQL, Power BI, QGIS, Excel, systèmes d'information.
+- Supply chain : approvisionnements, prévision de la demande, S&OP, conception de réseaux, green supply chain.
+- Énergie : enjeux énergétiques, transition bas carbone.
+- Outils : R, Python, SQL, Power BI, QGIS, Excel.
 - Savoir-faire : analyser un réseau, comparer des solutions (coût, délai, risque, carbone), présenter une décision en anglais.
 
 </details>
