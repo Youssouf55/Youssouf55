@@ -1,6 +1,6 @@
 <a href="https://www.linkedin.com/in/youssouf-bechir-youssouf"><img src="bandeau.svg" width="100%" alt="Youssouf Bechir, Chargé de mission Pricing chez GEODIS (groupe SNCF)"></a>
 
-<a href="https://www.linkedin.com/in/youssouf-bechir-youssouf"><img src="linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/youssouf-bechir-youssouf"><img src="linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp; <a href="https://youssouf55.github.io/"><img src="portfolio.svg" height="36" alt="Portfolio"></a>
 
 <p>
 <picture>
