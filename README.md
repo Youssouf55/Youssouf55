@@ -21,7 +21,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="parcours-tel.svg">
-  <img src="parcours.svg" width="100%" alt="Lycée Jean-Baptiste Corot en 2021, MOSAIC BLEU en 2022, Université de Caen Normandie en 2023, U Logistique en 2024, GEODIS et Sorbonne Université en 2026">
+  <img src="parcours.svg" width="100%" alt="Formation : Lycée Jean-Baptiste Corot, sept. 2021 - juin 2023 ; Université de Caen Normandie, sept. 2023 - juin 2026 ; Sorbonne Université, depuis sept. 2026. Expérience : MOSAIC BLEU, janv. 2022 - déc. 2024 ; Mosaic International, juin 2023 - août 2023 ; Alternative Group Investment, juin 2024 - août 2024 ; U Logistique, sept. 2024 - août 2026 ; GEODIS, depuis sept. 2026">
 </picture>
 </p>
 
