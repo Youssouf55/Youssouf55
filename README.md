@@ -117,7 +117,7 @@ Conception et déploiement d'un outil de pilotage pour une entreprise du secteur
 <details>
 <summary><b>Master TLTE</b>, Sorbonne Université, sept. 2026 - aujourd'hui</summary>
 
-Commerce et transport internationaux, géopolitique, droit, finance, énergie. En anglais, en alternance.
+Master TLTE à la Sorbonne, parcours 100 % en anglais, en alternance.
 
 - Commerce international : incoterms, politiques et accords commerciaux, douanes, cadre juridique.
 - Transport : maritime, aérien, ferroviaire, routier, intermodal, conteneurisation, affrètement maritime.
